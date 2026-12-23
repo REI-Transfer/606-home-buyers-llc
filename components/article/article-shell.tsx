@@ -63,7 +63,7 @@ export function ArticleShell({
           <p>
             <Link href="/privacy" className="text-[#1a4d8f] underline">Privacy</Link>
             {" · "}
-            <Link href="/terms" className="text-[#1a4d8f] underline">Terms</Link>
+            <Link href="/terms" className="text-[#1a4d8f] underline">Terms &amp; Conditions</Link>
           </p>
         </footer>
       </article>
