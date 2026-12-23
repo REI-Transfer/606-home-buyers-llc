@@ -35,7 +35,7 @@ export function Footer({
               href={termsUrl}
               className="transition-colors hover:text-gray-900"
             >
-              Terms of Service
+              Terms &amp; Conditions
             </a>
             <span className="text-gray-300">|</span>
             <a
